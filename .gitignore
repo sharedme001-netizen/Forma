@@ -1,0 +1,18 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Generated reports, screenshots, recordings and audit captures
+evidence/
+test-results/
+playwright-report/
+
+# Local configuration, credentials and caches
+.env
+.env.*
+!.env.example
+*.local
+*.log
+.cache/
+font-cache/
+.DS_Store
